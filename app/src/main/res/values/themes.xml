@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.MandiOnline" parent="Theme.AppCompat.DayNight.NoActionBar">
+        <item name="colorPrimary">#3B6D11</item>
+        <item name="android:windowBackground">@color/window_bg</item>
+    </style>
+</resources>

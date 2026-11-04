@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">मंडी ऑनलाइन</string>
+
+    <string name="choose_language">अपनी भाषा चुनें</string>
+    <string name="continue_btn">आगे बढ़ें</string>
+    <string name="consent_title">शुरू करने से पहले</string>
+    <string name="consent_location">जब आप अपनी फसल डालेंगे, तो उसकी सटीक GPS लोकेशन खरीदारों को दिखेगी ताकि वे आप तक पहुँच सकें।</string>
+    <string name="consent_distance">आपके फ़ोन की लोकेशन सिर्फ़ आपके फ़ोन पर दूरी दिखाने के लिए इस्तेमाल होती है। ब्राउज़ करते समय यह हमारे सर्वर पर सेव नहीं होती।</string>
+    <string name="consent_phone">आपका फ़ोन नंबर सिर्फ़ उन साइन-इन किए हुए लोगों को दिखेगा जो आपसे संपर्क करना चाहते हैं।</string>
+    <string name="consent_ads">ऐप में विज्ञापन दिखते हैं। प्रीमियम प्लान लेने पर ज़्यादातर विज्ञापन हट जाते हैं।</string>
+    <string name="consent_agree">मैं नियम और गोपनीयता नीति से सहमत हूँ</string>
+
+    <string name="choose_district">ज़िला चुनें</string>
+    <string name="district_label">%1$s ज़िला</string>
+    <string name="crop_categories">आप क्या खरीदना चाहते हैं?</string>
+    <string name="more">और</string>
+    <string name="nearby_listings">इस ज़िले की फसलें</string>
+    <string name="see_all">सभी देखें</string>
+    <string name="sell_your_crop">अपनी फसल बेचें</string>
+    <string name="sell_coming">फसल डालने की सुविधा अगले अपडेट (v1.001) में आएगी।</string>
+    <string name="pick_district_first">पहले ज़िला चुनें।</string>
+    <string name="language">भाषा</string>
+
+    <string name="search_place_hint">ज़िला या तहसील का नाम लिखें</string>
+    <string name="browse_by_state">या राज्य चुनें</string>
+    <string name="tehsil_of">तहसील · %1$s</string>
+    <string name="no_place_found">कोई ज़िला या तहसील नहीं मिली</string>
+
+    <string name="all_district">पूरा %1$s</string>
+    <string name="all_crops">सभी फसलें</string>
+    <string name="select_crop">फसल चुनें</string>
+    <string name="search_crop_hint">फसल खोजें</string>
+    <string name="header_seller_place">फसल · जगह</string>
+    <string name="header_price">भाव</string>
+    <string name="sort">क्रम</string>
+    <string name="sort_nearest">सबसे पास पहले</string>
+    <string name="sort_newest">सबसे नई पहले</string>
+    <string name="sort_price_low">भाव: कम से ज़्यादा</string>
+    <string name="sort_price_high">भाव: ज़्यादा से कम</string>
+    <string name="sort_qty">सबसे ज़्यादा मात्रा</string>
+    <string name="no_listings">यहाँ अभी कोई फसल नहीं है। पूरा ज़िला या दूसरी फसल देखें।</string>
+    <string name="allow_location">दूरी देखने के लिए लोकेशन की अनुमति दें</string>
+    <string name="distance_on">आपकी लोकेशन से दूरी (सीधी रेखा में)</string>
+    <string name="km">%1$s किमी</string>
+    <string name="today">आज</string>
+    <plurals name="days_ago">
+        <item quantity="one">%d दिन पहले</item>
+        <item quantity="other">%d दिन पहले</item>
+    </plurals>
+    <string name="listing_count">%1$d फसलें</string>
+
+    <string name="sample_banner">यह जाँच के लिए नमूना है। असली फसलें v1.001 से आएँगी।</string>
+    <string name="quantity">मात्रा</string>
+    <string name="price">भाव</string>
+    <string name="variety">किस्म</string>
+    <string name="location">जगह</string>
+    <string name="distance">दूरी</string>
+    <string name="posted">डाला गया</string>
+    <string name="seller">विक्रेता</string>
+    <string name="negotiable">मोलभाव संभव</string>
+    <string name="fixed_price">पक्का भाव</string>
+    <string name="navigate">रास्ता देखें</string>
+    <string name="call">कॉल करें</string>
+    <string name="whatsapp">व्हाट्सऐप</string>
+    <string name="login_coming">विक्रेता से संपर्क के लिए Google साइन-इन अगले अपडेट (v1.001) में आएगा।</string>
+    <string name="per_unit">/%1$s</string>
+    <string name="back">वापस</string>
+
+    <string name="unit_kg">किलो</string>
+    <string name="unit_quintal">क्विंटल</string>
+    <string name="unit_tonne">टन</string>
+    <string name="unit_crate">क्रेट</string>
+    <string name="unit_piece">नग</string>
+</resources>

@@ -1,0 +1,32 @@
+{
+  "_note": "SAMPLE LISTINGS for v1.000 testing only. Real listings come from the server from v1.001.",
+  "listings": [
+    {"id": "s1", "crop": "wheat", "variety": "Sharbati", "qty": 40, "unit": "quintal", "price": 2650, "negotiable": true, "tehsil": "23-SGR-03", "lat": 24.043, "lng": 78.330, "seller": "Ramesh P.", "daysAgo": 2},
+    {"id": "s2", "crop": "wheat", "variety": "Lokwan", "qty": 25, "unit": "quintal", "price": 2520, "negotiable": true, "tehsil": "23-SGR-02", "lat": 24.180, "lng": 78.200, "seller": "Suresh Y.", "daysAgo": 1},
+    {"id": "s3", "crop": "wheat", "variety": "MP 322", "qty": 18, "unit": "quintal", "price": 2480, "negotiable": false, "tehsil": "23-SGR-04", "lat": 23.789, "lng": 78.393, "seller": "Mohan L.", "daysAgo": 4},
+    {"id": "s4", "crop": "wheat", "variety": "Sharbati", "qty": 10, "unit": "quintal", "price": 2700, "negotiable": true, "tehsil": "23-SGR-05", "lat": 24.040, "lng": 78.960, "seller": "Kamla D.", "daysAgo": 0},
+    {"id": "s5", "crop": "chana", "variety": "Desi", "qty": 15, "unit": "quintal", "price": 5800, "negotiable": true, "tehsil": "23-SGR-02", "lat": 24.172, "lng": 78.215, "seller": "Rajesh S.", "daysAgo": 1},
+    {"id": "s6", "crop": "chana", "variety": "JG 14", "qty": 30, "unit": "quintal", "price": 5650, "negotiable": true, "tehsil": "23-SGR-01", "lat": 23.838, "lng": 78.738, "seller": "Prakash T.", "daysAgo": 3},
+    {"id": "s7", "crop": "soybean", "variety": "JS 9560", "qty": 22, "unit": "quintal", "price": 4450, "negotiable": true, "tehsil": "23-SGR-04", "lat": 23.795, "lng": 78.380, "seller": "Govind R.", "daysAgo": 3},
+    {"id": "s8", "crop": "tur", "variety": "", "qty": 8, "unit": "quintal", "price": 7200, "negotiable": false, "tehsil": "23-SGR-06", "lat": 23.636, "lng": 79.063, "seller": "Hari K.", "daysAgo": 5},
+    {"id": "s9", "crop": "masoor", "variety": "", "qty": 12, "unit": "quintal", "price": 6100, "negotiable": true, "tehsil": "23-SGR-03", "lat": 24.050, "lng": 78.345, "seller": "Dinesh M.", "daysAgo": 2},
+    {"id": "s10", "crop": "onion", "variety": "Red", "qty": 50, "unit": "quintal", "price": 1400, "negotiable": true, "tehsil": "23-SGR-01", "lat": 23.850, "lng": 78.760, "seller": "Anil B.", "daysAgo": 1},
+    {"id": "s11", "crop": "tomato", "variety": "Desi", "qty": 120, "unit": "crate", "price": 260, "negotiable": true, "tehsil": "23-SGR-01", "lat": 23.820, "lng": 78.700, "seller": "Seema V.", "daysAgo": 0},
+    {"id": "s12", "crop": "bhusa", "variety": "", "qty": 40, "unit": "quintal", "price": 650, "negotiable": true, "tehsil": "23-SGR-02", "lat": 24.190, "lng": 78.230, "seller": "Lakhan S.", "daysAgo": 6},
+    {"id": "s13", "crop": "wheat", "variety": "Sharbati", "qty": 60, "unit": "quintal", "price": 2600, "negotiable": true, "tehsil": "23-VDS-01", "lat": 23.525, "lng": 77.806, "seller": "Vikram J.", "daysAgo": 2},
+    {"id": "s14", "crop": "chana", "variety": "Desi", "qty": 200, "unit": "quintal", "price": 5500, "negotiable": true, "tehsil": "23-VDS-02", "lat": 23.850, "lng": 77.930, "seller": "Basoda Kisan FPO", "daysAgo": 1},
+    {"id": "s15", "crop": "soybean", "variety": "", "qty": 35, "unit": "quintal", "price": 4380, "negotiable": true, "tehsil": "23-VDS-03", "lat": 24.103, "lng": 77.690, "seller": "Imran K.", "daysAgo": 4},
+    {"id": "s16", "crop": "soybean", "variety": "JS 2034", "qty": 45, "unit": "quintal", "price": 4500, "negotiable": true, "tehsil": "23-IND-02", "lat": 22.975, "lng": 75.827, "seller": "Sunil P.", "daysAgo": 1},
+    {"id": "s17", "crop": "garlic", "variety": "Ooty", "qty": 20, "unit": "quintal", "price": 9000, "negotiable": true, "tehsil": "23-IND-03", "lat": 22.851, "lng": 75.543, "seller": "Manoj C.", "daysAgo": 2},
+    {"id": "s18", "crop": "potato", "variety": "Jyoti", "qty": 80, "unit": "quintal", "price": 1100, "negotiable": true, "tehsil": "09-LKO-02", "lat": 26.922, "lng": 80.710, "seller": "Ram Singh", "daysAgo": 1},
+    {"id": "s19", "crop": "mango", "variety": "Dasheri", "qty": 30, "unit": "quintal", "price": 4500, "negotiable": true, "tehsil": "09-LKO-02", "lat": 26.930, "lng": 80.700, "seller": "Malihabad Bagh", "daysAgo": 0},
+    {"id": "s20", "crop": "tur", "variety": "", "qty": 25, "unit": "quintal", "price": 7100, "negotiable": true, "tehsil": "27-LTR-02", "lat": 18.393, "lng": 77.116, "seller": "Sanjay P.", "daysAgo": 3},
+    {"id": "s21", "crop": "soybean", "variety": "", "qty": 60, "unit": "quintal", "price": 4400, "negotiable": true, "tehsil": "27-LTR-03", "lat": 18.250, "lng": 76.500, "seller": "Ganesh S.", "daysAgo": 2},
+    {"id": "s22", "crop": "wheat", "variety": "PBW 343", "qty": 100, "unit": "quintal", "price": 2450, "negotiable": false, "tehsil": "03-LDH-02", "lat": 30.705, "lng": 76.222, "seller": "Gurpreet S.", "daysAgo": 1},
+    {"id": "s23", "crop": "paddy", "variety": "PR 126", "qty": 150, "unit": "quintal", "price": 2300, "negotiable": true, "tehsil": "03-LDH-03", "lat": 30.787, "lng": 75.474, "seller": "Harjit K.", "daysAgo": 4},
+    {"id": "s24", "crop": "ragi", "variety": "", "qty": 20, "unit": "quintal", "price": 3800, "negotiable": true, "tehsil": "29-MYS-02", "lat": 12.118, "lng": 76.683, "seller": "Manjunath G.", "daysAgo": 2},
+    {"id": "s25", "crop": "banana", "variety": "Nendran", "qty": 5, "unit": "tonne", "price": 22000, "negotiable": true, "tehsil": "29-MYS-03", "lat": 12.310, "lng": 76.290, "seller": "Shivakumar R.", "daysAgo": 1},
+    {"id": "s26", "crop": "paddy", "variety": "Ponni", "qty": 80, "unit": "quintal", "price": 2400, "negotiable": true, "tehsil": "33-TNJ-03", "lat": 10.425, "lng": 79.316, "seller": "Murugan A.", "daysAgo": 2},
+    {"id": "s27", "crop": "paddy", "variety": "ADT 43", "qty": 60, "unit": "quintal", "price": 2350, "negotiable": true, "tehsil": "33-TNJ-04", "lat": 10.630, "lng": 79.250, "seller": "Selvam K.", "daysAgo": 5}
+  ]
+}

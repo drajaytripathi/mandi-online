@@ -1,0 +1,81 @@
+{
+  "_note": "SAMPLE DATA for v1.000 testing only. Will be replaced by the full Government LGD list of all states, districts and tehsils.",
+  "states": [
+    {"code": "23", "names": {"en": "Madhya Pradesh", "hi": "मध्य प्रदेश"},
+     "districts": [
+       {"code": "23-SGR", "names": {"en": "Sagar", "hi": "सागर"},
+        "tehsils": [
+          {"code": "23-SGR-01", "names": {"en": "Sagar", "hi": "सागर"}},
+          {"code": "23-SGR-02", "names": {"en": "Bina", "hi": "बीना"}},
+          {"code": "23-SGR-03", "names": {"en": "Khurai", "hi": "खुरई"}},
+          {"code": "23-SGR-04", "names": {"en": "Rahatgarh", "hi": "राहतगढ़"}},
+          {"code": "23-SGR-05", "names": {"en": "Banda", "hi": "बंडा"}},
+          {"code": "23-SGR-06", "names": {"en": "Rehli", "hi": "रहली"}}
+        ]},
+       {"code": "23-VDS", "names": {"en": "Vidisha", "hi": "विदिशा"},
+        "tehsils": [
+          {"code": "23-VDS-01", "names": {"en": "Vidisha", "hi": "विदिशा"}},
+          {"code": "23-VDS-02", "names": {"en": "Basoda", "hi": "बासौदा"}},
+          {"code": "23-VDS-03", "names": {"en": "Sironj", "hi": "सिरोंज"}},
+          {"code": "23-VDS-04", "names": {"en": "Kurwai", "hi": "कुरवाई"}}
+        ]},
+       {"code": "23-IND", "names": {"en": "Indore", "hi": "इंदौर"},
+        "tehsils": [
+          {"code": "23-IND-01", "names": {"en": "Indore", "hi": "इंदौर"}},
+          {"code": "23-IND-02", "names": {"en": "Sanwer", "hi": "सांवेर"}},
+          {"code": "23-IND-03", "names": {"en": "Depalpur", "hi": "देपालपुर"}},
+          {"code": "23-IND-04", "names": {"en": "Mhow", "hi": "महू"}}
+        ]}
+     ]},
+    {"code": "09", "names": {"en": "Uttar Pradesh", "hi": "उत्तर प्रदेश"},
+     "districts": [
+       {"code": "09-LKO", "names": {"en": "Lucknow", "hi": "लखनऊ"},
+        "tehsils": [
+          {"code": "09-LKO-01", "names": {"en": "Lucknow Sadar", "hi": "लखनऊ सदर"}},
+          {"code": "09-LKO-02", "names": {"en": "Malihabad", "hi": "मलिहाबाद"}},
+          {"code": "09-LKO-03", "names": {"en": "Mohanlalganj", "hi": "मोहनलालगंज"}},
+          {"code": "09-LKO-04", "names": {"en": "Bakshi Ka Talab", "hi": "बख्शी का तालाब"}}
+        ]}
+     ]},
+    {"code": "27", "names": {"en": "Maharashtra", "hi": "महाराष्ट्र", "mr": "महाराष्ट्र"},
+     "districts": [
+       {"code": "27-LTR", "names": {"en": "Latur", "hi": "लातूर", "mr": "लातूर"},
+        "tehsils": [
+          {"code": "27-LTR-01", "names": {"en": "Latur", "hi": "लातूर", "mr": "लातूर"}},
+          {"code": "27-LTR-02", "names": {"en": "Udgir", "hi": "उदगीर", "mr": "उदगीर"}},
+          {"code": "27-LTR-03", "names": {"en": "Ausa", "hi": "औसा", "mr": "औसा"}},
+          {"code": "27-LTR-04", "names": {"en": "Nilanga", "hi": "निलंगा", "mr": "निलंगा"}}
+        ]}
+     ]},
+    {"code": "03", "names": {"en": "Punjab", "hi": "पंजाब", "pa": "ਪੰਜਾਬ"},
+     "districts": [
+       {"code": "03-LDH", "names": {"en": "Ludhiana", "hi": "लुधियाना", "pa": "ਲੁਧਿਆਣਾ"},
+        "tehsils": [
+          {"code": "03-LDH-01", "names": {"en": "Ludhiana", "hi": "लुधियाना", "pa": "ਲੁਧਿਆਣਾ"}},
+          {"code": "03-LDH-02", "names": {"en": "Khanna", "hi": "खन्ना", "pa": "ਖੰਨਾ"}},
+          {"code": "03-LDH-03", "names": {"en": "Jagraon", "hi": "जगरांव", "pa": "ਜਗਰਾਓਂ"}},
+          {"code": "03-LDH-04", "names": {"en": "Samrala", "hi": "समराला", "pa": "ਸਮਰਾਲਾ"}}
+        ]}
+     ]},
+    {"code": "29", "names": {"en": "Karnataka", "hi": "कर्नाटक", "kn": "ಕರ್ನಾಟಕ"},
+     "districts": [
+       {"code": "29-MYS", "names": {"en": "Mysuru", "hi": "मैसूरु", "kn": "ಮೈಸೂರು"},
+        "tehsils": [
+          {"code": "29-MYS-01", "names": {"en": "Mysuru", "hi": "मैसूरु", "kn": "ಮೈಸೂರು"}},
+          {"code": "29-MYS-02", "names": {"en": "Nanjangud", "hi": "नंजनगूड", "kn": "ನಂಜನಗೂಡು"}},
+          {"code": "29-MYS-03", "names": {"en": "Hunsur", "hi": "हुनसूर", "kn": "ಹುಣಸೂರು"}},
+          {"code": "29-MYS-04", "names": {"en": "T. Narasipura", "hi": "टी. नरसीपुरा", "kn": "ತಿ. ನರಸೀಪುರ"}}
+        ]}
+     ]},
+    {"code": "33", "names": {"en": "Tamil Nadu", "hi": "तमिलनाडु", "ta": "தமிழ்நாடு"},
+     "districts": [
+       {"code": "33-TNJ", "names": {"en": "Thanjavur", "hi": "तंजावुर", "ta": "தஞ்சாவூர்"},
+        "tehsils": [
+          {"code": "33-TNJ-01", "names": {"en": "Thanjavur", "hi": "तंजावुर", "ta": "தஞ்சாவூர்"}},
+          {"code": "33-TNJ-02", "names": {"en": "Kumbakonam", "hi": "कुंभकोणम", "ta": "கும்பகோணம்"}},
+          {"code": "33-TNJ-03", "names": {"en": "Pattukkottai", "hi": "पट्टुकोट्टई", "ta": "பட்டுக்கோட்டை"}},
+          {"code": "33-TNJ-04", "names": {"en": "Orathanadu", "hi": "ओरथनाडु", "ta": "ஒரத்தநாடு"}}
+        ]}
+     ]}
+  ]
+}

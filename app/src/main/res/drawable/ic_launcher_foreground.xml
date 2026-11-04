@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Simple wheat ear: stem + grains, inside the 66dp safe zone -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path android:fillColor="#FAEEDA"
+        android:pathData="M53,34h2v44h-2z" />
+    <path android:fillColor="#FAC775"
+        android:pathData="M54,30 C50,34 50,40 54,44 C58,40 58,34 54,30 Z" />
+    <path android:fillColor="#FAC775"
+        android:pathData="M53,46 C47,42 42,44 41,48 C46,51 50,50 53,48 Z M55,46 C61,42 66,44 67,48 C62,51 58,50 55,48 Z" />
+    <path android:fillColor="#FAC775"
+        android:pathData="M53,55 C47,51 42,53 41,57 C46,60 50,59 53,57 Z M55,55 C61,51 66,53 67,57 C62,60 58,59 55,57 Z" />
+    <path android:fillColor="#FAC775"
+        android:pathData="M53,64 C47,60 42,62 41,66 C46,69 50,68 53,66 Z M55,64 C61,60 66,62 67,66 C62,69 58,68 55,66 Z" />
+</vector>

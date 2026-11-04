@@ -1,0 +1,102 @@
+{
+  "categories": [
+    {"id": "grains", "icon": "grain", "perishable": false, "names": {"en": "Grains", "hi": "अनाज"},
+     "crops": [
+       {"id": "wheat", "names": {"en": "Wheat", "hi": "गेहूं"}},
+       {"id": "paddy", "names": {"en": "Paddy", "hi": "धान"}},
+       {"id": "rice", "names": {"en": "Rice", "hi": "चावल"}},
+       {"id": "maize", "names": {"en": "Maize", "hi": "मक्का"}},
+       {"id": "bajra", "names": {"en": "Bajra", "hi": "बाजरा"}},
+       {"id": "jowar", "names": {"en": "Jowar", "hi": "ज्वार"}},
+       {"id": "barley", "names": {"en": "Barley", "hi": "जौ"}},
+       {"id": "ragi", "names": {"en": "Ragi", "hi": "रागी"}}
+     ]},
+    {"id": "pulses", "icon": "pulse", "perishable": false, "names": {"en": "Pulses", "hi": "दालें"},
+     "crops": [
+       {"id": "chana", "names": {"en": "Chana", "hi": "चना"}},
+       {"id": "kabuli_chana", "names": {"en": "Kabuli chana", "hi": "काबुली चना"}},
+       {"id": "tur", "names": {"en": "Tur (Arhar)", "hi": "अरहर (तुअर)"}},
+       {"id": "moong", "names": {"en": "Moong", "hi": "मूंग"}},
+       {"id": "urad", "names": {"en": "Urad", "hi": "उड़द"}},
+       {"id": "masoor", "names": {"en": "Masoor", "hi": "मसूर"}},
+       {"id": "dry_peas", "names": {"en": "Dry peas", "hi": "सूखी मटर"}},
+       {"id": "rajma", "names": {"en": "Rajma", "hi": "राजमा"}}
+     ]},
+    {"id": "oilseeds", "icon": "oilseed", "perishable": false, "names": {"en": "Oilseeds", "hi": "तिलहन"},
+     "crops": [
+       {"id": "soybean", "names": {"en": "Soybean", "hi": "सोयाबीन"}},
+       {"id": "mustard", "names": {"en": "Mustard", "hi": "सरसों"}},
+       {"id": "groundnut", "names": {"en": "Groundnut", "hi": "मूंगफली"}},
+       {"id": "sesame", "names": {"en": "Sesame", "hi": "तिल"}},
+       {"id": "sunflower", "names": {"en": "Sunflower", "hi": "सूरजमुखी"}},
+       {"id": "linseed", "names": {"en": "Linseed", "hi": "अलसी"}},
+       {"id": "castor", "names": {"en": "Castor", "hi": "अरंडी"}}
+     ]},
+    {"id": "vegetables", "icon": "vegetable", "perishable": true, "names": {"en": "Vegetables", "hi": "सब्ज़ियाँ"},
+     "crops": [
+       {"id": "potato", "names": {"en": "Potato", "hi": "आलू"}},
+       {"id": "onion", "names": {"en": "Onion", "hi": "प्याज"}},
+       {"id": "tomato", "names": {"en": "Tomato", "hi": "टमाटर"}},
+       {"id": "cauliflower", "names": {"en": "Cauliflower", "hi": "फूलगोभी"}},
+       {"id": "cabbage", "names": {"en": "Cabbage", "hi": "पत्तागोभी"}},
+       {"id": "brinjal", "names": {"en": "Brinjal", "hi": "बैंगन"}},
+       {"id": "okra", "names": {"en": "Okra (Bhindi)", "hi": "भिंडी"}},
+       {"id": "green_chilli", "names": {"en": "Green chilli", "hi": "हरी मिर्च"}},
+       {"id": "green_peas", "names": {"en": "Green peas", "hi": "हरी मटर"}},
+       {"id": "bottle_gourd", "names": {"en": "Bottle gourd", "hi": "लौकी"}}
+     ]},
+    {"id": "fruits", "icon": "fruit", "perishable": true, "names": {"en": "Fruits", "hi": "फल"},
+     "crops": [
+       {"id": "banana", "names": {"en": "Banana", "hi": "केला"}},
+       {"id": "mango", "names": {"en": "Mango", "hi": "आम"}},
+       {"id": "orange", "names": {"en": "Orange", "hi": "संतरा"}},
+       {"id": "guava", "names": {"en": "Guava", "hi": "अमरूद"}},
+       {"id": "papaya", "names": {"en": "Papaya", "hi": "पपीता"}},
+       {"id": "pomegranate", "names": {"en": "Pomegranate", "hi": "अनार"}},
+       {"id": "grapes", "names": {"en": "Grapes", "hi": "अंगूर"}},
+       {"id": "watermelon", "names": {"en": "Watermelon", "hi": "तरबूज"}}
+     ]},
+    {"id": "spices", "icon": "spice", "perishable": false, "names": {"en": "Spices", "hi": "मसाले"},
+     "crops": [
+       {"id": "coriander", "names": {"en": "Coriander seed", "hi": "धनिया"}},
+       {"id": "cumin", "names": {"en": "Cumin", "hi": "जीरा"}},
+       {"id": "turmeric", "names": {"en": "Turmeric", "hi": "हल्दी"}},
+       {"id": "dry_chilli", "names": {"en": "Dry chilli", "hi": "सूखी लाल मिर्च"}},
+       {"id": "garlic", "names": {"en": "Garlic", "hi": "लहसुन"}},
+       {"id": "methi_seed", "names": {"en": "Fenugreek seed", "hi": "मेथी दाना"}},
+       {"id": "ajwain", "names": {"en": "Ajwain", "hi": "अजवाइन"}},
+       {"id": "fennel", "names": {"en": "Fennel", "hi": "सौंफ"}}
+     ]},
+    {"id": "fibre", "icon": "fibre", "perishable": false, "names": {"en": "Fibre crops", "hi": "रेशा फसलें"},
+     "crops": [
+       {"id": "cotton", "names": {"en": "Cotton", "hi": "कपास"}},
+       {"id": "jute", "names": {"en": "Jute", "hi": "जूट"}}
+     ]},
+    {"id": "cash", "icon": "cash", "perishable": false, "names": {"en": "Cash crops", "hi": "नकदी फसलें"},
+     "crops": [
+       {"id": "sugarcane", "names": {"en": "Sugarcane", "hi": "गन्ना"}}
+     ]},
+    {"id": "dryfruits", "icon": "dryfruit", "perishable": false, "names": {"en": "Dry fruits", "hi": "सूखे मेवे"},
+     "crops": [
+       {"id": "makhana", "names": {"en": "Makhana", "hi": "मखाना"}},
+       {"id": "cashew", "names": {"en": "Cashew", "hi": "काजू"}},
+       {"id": "almond", "names": {"en": "Almond", "hi": "बादाम"}},
+       {"id": "walnut", "names": {"en": "Walnut", "hi": "अखरोट"}}
+     ]},
+    {"id": "fodder", "icon": "fodder", "perishable": false, "names": {"en": "Fodder", "hi": "चारा"},
+     "crops": [
+       {"id": "bhusa", "names": {"en": "Wheat straw (Bhusa)", "hi": "भूसा"}},
+       {"id": "paddy_straw", "names": {"en": "Paddy straw", "hi": "पुआल"}},
+       {"id": "green_fodder", "names": {"en": "Green fodder", "hi": "हरा चारा"}}
+     ]},
+    {"id": "flowers", "icon": "flower", "perishable": true, "names": {"en": "Flowers", "hi": "फूल"},
+     "crops": [
+       {"id": "marigold", "names": {"en": "Marigold", "hi": "गेंदा"}},
+       {"id": "rose", "names": {"en": "Rose", "hi": "गुलाब"}}
+     ]},
+    {"id": "other", "icon": "other", "perishable": false, "names": {"en": "Other", "hi": "अन्य"},
+     "crops": [
+       {"id": "other", "names": {"en": "Other", "hi": "अन्य"}}
+     ]}
+  ]
+}
