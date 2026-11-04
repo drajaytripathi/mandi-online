@@ -6,7 +6,7 @@ import org.json.JSONObject
 private fun Context.readAsset(name: String): String =
     assets.open(name).bufferedReader(Charsets.UTF_8).use { it.readText() }
 
-private fun JSONObject.names(): LocalNames {
+private fun JSONObject.localNames(): LocalNames {
     val o = getJSONObject("names")
     return LocalNames(o.keys().asSequence().associateWith { o.getString(it) })
 }
@@ -31,11 +31,11 @@ class LocationRepository(context: Context) {
                 val tArr = d.getJSONArray("tehsils")
                 val tehsils = (0 until tArr.length()).map { k ->
                     val t = tArr.getJSONObject(k)
-                    Tehsil(t.getString("code"), t.names(), dCode)
+                    Tehsil(t.getString("code"), t.localNames(), dCode)
                 }
-                District(dCode, d.names(), stateCode, tehsils)
+                District(dCode, d.localNames(), stateCode, tehsils)
             }
-            StateArea(stateCode, s.names(), districts)
+            StateArea(stateCode, s.localNames(), districts)
         }
         districtsByCode = states.flatMap { it.districts }.associateBy { it.code }
         tehsilsByCode = districtsByCode.values.flatMap { it.tehsils }.associateBy { it.code }
@@ -74,9 +74,9 @@ class CropRepository(context: Context) {
             val cArr = c.getJSONArray("crops")
             val crops = (0 until cArr.length()).map { j ->
                 val cr = cArr.getJSONObject(j)
-                Crop(cr.getString("id"), cr.names(), catId)
+                Crop(cr.getString("id"), cr.localNames(), catId)
             }
-            CropCategory(catId, c.names(), c.getBoolean("perishable"), crops)
+            CropCategory(catId, c.localNames(), c.getBoolean("perishable"), crops)
         }
         cropsById = categories.flatMap { it.crops }.associateBy { it.id }
     }
