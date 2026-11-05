@@ -69,7 +69,7 @@ class SellForm {
     val photos = mutableStateListOf<File>()
     var addingPhoto by mutableStateOf(false)
     var posting by mutableStateOf(false)
-    @StringRes var error by mutableStateOf<Int?>(null)
+    var error by mutableStateOf<Int?>(null)
 
     fun reset() {
         categoryId = null; cropId = null; variety = ""; quantity = ""; unit = QtyUnit.QUINTAL
@@ -124,7 +124,7 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
     val sell = SellForm()
 
     /** One-time message shown as a snackbar, then cleared by the screen. */
-    @StringRes var message by mutableStateOf<Int?>(null)
+    var message by mutableStateOf<Int?>(null)
 
     /** Category tapped before a district was chosen; open results after picking a place. */
     private var openResultsAfterPick = false
