@@ -18,7 +18,6 @@
     <string name="nearby_listings">इस ज़िले की फसलें</string>
     <string name="see_all">सभी देखें</string>
     <string name="sell_your_crop">अपनी फसल बेचें</string>
-    <string name="sell_coming">फसल डालने की सुविधा अगले अपडेट (v1.001) में आएगी।</string>
     <string name="pick_district_first">पहले ज़िला चुनें।</string>
     <string name="language">भाषा</string>
 
@@ -50,7 +49,7 @@
     </plurals>
     <string name="listing_count">%1$d फसलें</string>
 
-    <string name="sample_banner">यह जाँच के लिए नमूना है। असली फसलें v1.001 से आएँगी।</string>
+    <string name="sample_banner">यह जाँच के लिए नमूना है, असली विक्रेता नहीं।</string>
     <string name="quantity">मात्रा</string>
     <string name="price">भाव</string>
     <string name="variety">किस्म</string>
@@ -63,7 +62,7 @@
     <string name="navigate">रास्ता देखें</string>
     <string name="call">कॉल करें</string>
     <string name="whatsapp">व्हाट्सऐप</string>
-    <string name="login_coming">विक्रेता से संपर्क के लिए Google साइन-इन अगले अपडेट (v1.001) में आएगा।</string>
+    <string name="login_coming">विक्रेता को कॉल और WhatsApp अगले अपडेट (v1.002) में आएगा।</string>
     <string name="per_unit">/%1$s</string>
     <string name="back">वापस</string>
 
@@ -72,4 +71,88 @@
     <string name="unit_tonne">टन</string>
     <string name="unit_crate">क्रेट</string>
     <string name="unit_piece">नग</string>
+
+    <!-- v1.001: sign-in, profile, account -->
+    <string name="me">मेरा</string>
+    <string name="sign_in">साइन इन</string>
+    <string name="sign_in_why_sell">फसल डालने के लिए Google से साइन इन करें। खरीदारों को आपका नाम और फसल की जगह दिखेगी।</string>
+    <string name="sign_in_why_account">अपनी फसलें देखने और बदलने के लिए Google से साइन इन करें।</string>
+    <string name="sign_in_privacy">आपका Google खाता सिर्फ़ लॉग-इन के लिए है। आपका ईमेल किसी को नहीं दिखेगा।</string>
+    <string name="continue_google">Google से आगे बढ़ें</string>
+    <string name="your_profile">आपकी जानकारी</string>
+    <string name="your_name">आपका नाम (खरीदारों को दिखेगा)</string>
+    <string name="mobile_number">मोबाइल नंबर</string>
+    <string name="phone_note">खरीदार इसी नंबर पर कॉल या WhatsApp करेंगे। यह सिर्फ़ साइन-इन किए लोगों को दिखेगा।</string>
+    <string name="save">सेव करें</string>
+    <string name="my_account">मेरा खाता</string>
+    <string name="edit">बदलें</string>
+    <string name="my_listings">मेरी फसलें</string>
+    <string name="no_my_listings">आपने अभी तक कोई फसल नहीं डाली है।</string>
+    <string name="sign_out">साइन आउट</string>
+    <string name="delete_account">मेरा खाता हटाएँ</string>
+    <string name="delete_account_q">खाता हटाना है?</string>
+    <string name="delete_account_detail">आपकी जानकारी, सारी फसलें और फ़ोटो हमेशा के लिए हट जाएँगी। यह वापस नहीं होगा।</string>
+    <string name="account_deleted">आपका खाता हटा दिया गया है।</string>
+    <string name="delete_listing_q">यह फसल हटानी है?</string>
+    <string name="delete">हटाएँ</string>
+    <string name="cancel">रद्द करें</string>
+    <string name="mark_sold">बिक गई</string>
+    <string name="renew">फिर से दिखाएँ</string>
+    <string name="status_sold">बिक गई</string>
+    <string name="status_expired">समय खत्म। फिर दिखाने के लिए \"फिर से दिखाएँ\" दबाएँ</string>
+    <string name="expires_today">आज आखिरी दिन</string>
+    <plurals name="days_left">
+        <item quantity="one">%d दिन और दिखेगी</item>
+        <item quantity="other">%d दिन और दिखेगी</item>
+    </plurals>
+    <string name="marked_sold">बिकी हुई मार्क कर दी।</string>
+    <string name="renewed">फसल फिर से दिख रही है।</string>
+    <string name="deleted">फसल हटा दी।</string>
+
+    <!-- v1.001: sell form -->
+    <string name="step_crop">कौन सी फसल?</string>
+    <string name="variety_optional">किस्म (ज़रूरी नहीं), जैसे शरबती, 1121</string>
+    <string name="step_quantity">कितनी?</string>
+    <string name="step_price">आपका भाव</string>
+    <string name="price_per">भाव प्रति %1$s</string>
+    <string name="step_place">फसल कहाँ है?</string>
+    <string name="where_is_crop">फसल कहाँ है?</string>
+    <string name="choose_tehsil">तहसील चुनें</string>
+    <string name="step_gps">सही जगह</string>
+    <string name="gps_hint">अपनी फसल, खेत या गोदाम पर खड़े होकर बटन दबाएँ। खरीदार यही जगह देखेंगे और रास्ता पा सकेंगे।</string>
+    <string name="gps_capture">यहाँ का GPS लें</string>
+    <string name="gps_again">फिर से लें</string>
+    <string name="gps_finding">आपकी जगह ढूँढ रहे हैं…</string>
+    <string name="gps_saved">जगह सेव हो गई</string>
+    <string name="gps_accuracy">सटीकता ± %1$d मीटर</string>
+    <string name="gps_weak">GPS कमज़ोर है। खुली जगह पर जाकर फिर से लें।</string>
+    <string name="check_on_map">नक्शे पर देखें</string>
+    <string name="step_photos">फ़ोटो</string>
+    <string name="camera">कैमरा</string>
+    <string name="gallery">गैलरी</string>
+    <string name="upload_more_photos">सेलर प्रीमियम से और फ़ोटो डालें (जल्द आ रहा है)</string>
+    <string name="post_listing">फसल डालें</string>
+    <string name="posting">डाल रहे हैं…</string>
+    <string name="posted_ok">आपकी फसल डल गई! आपके ज़िले के खरीदार इसे अब देख सकते हैं।</string>
+
+    <!-- v1.001: messages -->
+    <string name="server_not_ready">यह जाँच वाला संस्करण अभी सर्वर से जुड़ा नहीं है।</string>
+    <string name="sample_tag">नमूना</string>
+    <string name="err_load">फसलें नहीं खुलीं। इंटरनेट जाँचें।</string>
+    <string name="retry">फिर कोशिश करें</string>
+    <string name="err_login">साइन इन नहीं हुआ। इंटरनेट जाँचकर फिर कोशिश करें।</string>
+    <string name="err_name">अपना नाम लिखें।</string>
+    <string name="err_phone">सही 10 अंकों का मोबाइल नंबर लिखें।</string>
+    <string name="err_network">कुछ गड़बड़ हुई। इंटरनेट जाँचकर फिर कोशिश करें।</string>
+    <string name="err_pick_crop">फसल चुनें।</string>
+    <string name="err_quantity">मात्रा लिखें।</string>
+    <string name="err_price">भाव लिखें।</string>
+    <string name="err_pick_tehsil">फसल का ज़िला और तहसील चुनें।</string>
+    <string name="err_gps">फसल के पास खड़े होकर \"यहाँ का GPS लें\" दबाएँ।</string>
+    <string name="err_gps_failed">जगह नहीं मिली। GPS चालू करके फिर कोशिश करें।</string>
+    <string name="err_gps_permission">फसल की जगह बताने के लिए सटीक लोकेशन की अनुमति दें।</string>
+    <string name="err_photo">यह फ़ोटो नहीं लग पाई। दूसरी फ़ोटो चुनें।</string>
+    <string name="err_photo_server">इस जाँच संस्करण में फ़ोटो अपलोड चालू नहीं है। फ़ोटो हटाकर फसल डालें।</string>
+    <string name="err_limit_active">आपकी 10 फसलें पहले से चल रही हैं। पहले किसी को \"बिक गई\" करें या हटाएँ।</string>
+    <string name="err_limit_daily">आज बहुत फसलें डाल दीं। कल फिर कोशिश करें।</string>
 </resources>

@@ -23,6 +23,12 @@ jobs:
       - uses: gradle/actions/setup-gradle@v4
 
       - name: Build debug APK
+        env:
+          # Public app keys stored as GitHub repository secrets (empty = sample-data build).
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_ANON_KEY: ${{ secrets.SUPABASE_ANON_KEY }}
+          GOOGLE_WEB_CLIENT_ID: ${{ secrets.GOOGLE_WEB_CLIENT_ID }}
+          PHOTO_WORKER_URL: ${{ secrets.PHOTO_WORKER_URL }}
         run: |
           chmod +x gradlew
           ./gradlew --no-daemon assembleDebug

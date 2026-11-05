@@ -39,6 +39,26 @@ object Geo {
         ContextCompat.checkSelfPermission(context, android.Manifest.permission.ACCESS_COARSE_LOCATION) ==
             PackageManager.PERMISSION_GRANTED
 
+    fun hasFinePermission(context: Context): Boolean =
+        ContextCompat.checkSelfPermission(context, android.Manifest.permission.ACCESS_FINE_LOCATION) ==
+            PackageManager.PERMISSION_GRANTED
+
+    /** Exact GPS fix for a new listing (seller stands at the crop). Accuracy in metres. */
+    data class Fix(val point: LatLng, val accuracyM: Float)
+
+    @SuppressLint("MissingPermission")
+    suspend fun preciseFix(context: Context): Fix? {
+        if (!hasFinePermission(context)) return null
+        val client = LocationServices.getFusedLocationProviderClient(context)
+        return try {
+            client.getCurrentLocation(Priority.PRIORITY_HIGH_ACCURACY, CancellationTokenSource().token)
+                .await()
+                ?.let { Fix(LatLng(it.latitude, it.longitude), it.accuracy) }
+        } catch (e: Exception) {
+            null
+        }
+    }
+
     /** Phone's current location, used only on the phone. Returns null if unavailable. */
     @SuppressLint("MissingPermission")
     suspend fun currentLocation(context: Context): LatLng? {

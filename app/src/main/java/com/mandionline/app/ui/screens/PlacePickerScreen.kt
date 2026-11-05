@@ -35,15 +35,15 @@ import com.mandionline.app.ui.theme.MandiColors
 /** Pick a district or tehsil: type its name (any language) or browse state → district. */
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
-fun PlacePickerScreen(vm: AppViewModel) {
+fun PlacePickerScreen(vm: AppViewModel, forSelling: Boolean = false) {
     val lang = vm.currentLanguage()
     var query by remember { mutableStateOf("") }
-    var openState by remember { mutableStateOf<String?>(vm.district?.stateCode) }
+    var openState by remember { mutableStateOf<String?>((if (forSelling) vm.sell.district else vm.district)?.stateCode) }
 
     Scaffold(
         topBar = {
             TopAppBar(
-                title = { Text(stringResource(R.string.choose_district)) },
+                title = { Text(stringResource(if (forSelling) R.string.where_is_crop else R.string.choose_district)) },
                 navigationIcon = { TextButton(onClick = { vm.back() }) { Text("←", fontSize = 22.sp) } },
             )
         },

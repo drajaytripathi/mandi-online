@@ -29,7 +29,6 @@ import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
-import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
@@ -43,23 +42,21 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.mandionline.app.R
 import com.mandionline.app.data.CropCategory
+import com.mandionline.app.ui.AfterLogin
 import com.mandionline.app.ui.AppViewModel
 import com.mandionline.app.ui.theme.MandiColors
-import kotlinx.coroutines.launch
 
 /** Home screen, style B: big location selector, big category tiles, big Sell button. */
 @Composable
 fun HomeScreen(vm: AppViewModel, snackbar: SnackbarHostState) {
     val lang = vm.currentLanguage()
-    val scope = rememberCoroutineScope()
-    val sellMsg = stringResource(R.string.sell_coming)
     var showAllCategories by remember { mutableStateOf(false) }
 
     Scaffold(
         snackbarHost = { SnackbarHost(snackbar) },
         bottomBar = {
             Button(
-                onClick = { scope.launch { snackbar.showSnackbar(sellMsg) } },
+                onClick = { vm.requireLogin(AfterLogin.SELL) },
                 modifier = Modifier.fillMaxWidth().navigationBarsPadding().padding(16.dp).height(56.dp),
                 shape = RoundedCornerShape(12.dp),
             ) { Text("＋  " + stringResource(R.string.sell_your_crop), fontSize = 18.sp, fontWeight = FontWeight.SemiBold) }
@@ -83,7 +80,10 @@ fun HomeScreen(vm: AppViewModel, snackbar: SnackbarHostState) {
                     modifier = Modifier.weight(1f),
                 )
                 TextButton(onClick = { vm.openLanguage() }) {
-                    Text("अ/A  " + stringResource(R.string.language), color = MandiColors.Green)
+                    Text("अ/A", color = MandiColors.Green, fontSize = 16.sp)
+                }
+                TextButton(onClick = { vm.requireLogin(AfterLogin.ACCOUNT) }) {
+                    Text("👤 " + stringResource(R.string.me), color = MandiColors.Green, fontSize = 16.sp)
                 }
             }
 
@@ -154,7 +154,9 @@ fun HomeScreen(vm: AppViewModel, snackbar: SnackbarHostState) {
                 }
                 Spacer(Modifier.height(6.dp))
                 val preview = vm.rows(limitToFilters = false).take(4)
-                if (preview.isEmpty()) {
+                if (vm.loadFailed) {
+                    LoadFailed(vm)
+                } else if (preview.isEmpty()) {
                     Text(
                         stringResource(R.string.no_listings),
                         color = MandiColors.Gray,

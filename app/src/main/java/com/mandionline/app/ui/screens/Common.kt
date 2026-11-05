@@ -73,6 +73,7 @@ fun PriceBoardRow(vm: AppViewModel, row: ListingRow, lang: String, onClick: () -
     val l = row.listing
     val crop = vm.crops.crop(l.cropId)
     val place = vm.locations.tehsil(l.tehsilCode)?.names?.get(lang).orEmpty()
+    val sampleLabel = stringResource(R.string.sample_tag)
     Column(Modifier.fillMaxWidth().clickable(onClick = onClick)) {
         HorizontalDivider(color = MandiColors.Border, thickness = 0.5.dp)
         Row(
@@ -88,6 +89,7 @@ fun PriceBoardRow(vm: AppViewModel, row: ListingRow, lang: String, onClick: () -
                 ).joinToString(" · ") + " · " + quantityText(l.quantity) + " " + unitLabel(l.unit)
                 Text(title, fontWeight = FontWeight.Medium, fontSize = 15.sp, maxLines = 1, overflow = TextOverflow.Ellipsis)
                 val sub = buildList {
+                    if (l.isSample) add(sampleLabel)
                     add(place)
                     row.distanceKm?.let { add(stringResource(R.string.km, Geo.formatKm(it))) }
                     add(postedText(l.createdAtMillis))
@@ -105,4 +107,15 @@ fun PriceBoardRow(vm: AppViewModel, row: ListingRow, lang: String, onClick: () -
 @Composable
 fun SectionTitle(text: String, modifier: Modifier = Modifier) {
     Text(text, modifier = modifier, style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.SemiBold)
+}
+
+/** "Could not load listings" with a Retry button. */
+@Composable
+fun LoadFailed(vm: AppViewModel) {
+    Column(Modifier.fillMaxWidth().padding(16.dp)) {
+        Text(stringResource(R.string.err_load), color = MandiColors.Coral)
+        androidx.compose.material3.OutlinedButton(onClick = { vm.reloadDistrict() }) {
+            Text(stringResource(R.string.retry))
+        }
+    }
 }

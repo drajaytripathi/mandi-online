@@ -161,7 +161,9 @@ fun ResultsScreen(vm: AppViewModel) {
                     Text(stringResource(R.string.header_price), color = MandiColors.Gray, fontSize = 13.sp, modifier = Modifier.padding(start = 8.dp, end = 8.dp))
                 }
             }
-            if (rows.isEmpty()) {
+            if (vm.loadFailed) {
+                item { LoadFailed(vm) }
+            } else if (rows.isEmpty()) {
                 item {
                     Text(stringResource(R.string.no_listings), color = MandiColors.Gray, modifier = Modifier.padding(24.dp))
                 }
@@ -172,7 +174,7 @@ fun ResultsScreen(vm: AppViewModel) {
         }
     }
 
-    if (showCropDialog) CropDialog(vm, lang) { showCropDialog = false }
+    if (showCropDialog) CropDialog(vm, lang, onPick = { cat, crop -> vm.pickCrop(cat, crop) }) { showCropDialog = false }
 }
 
 @Composable
@@ -221,9 +223,18 @@ private fun SortButton(vm: AppViewModel) {
     }
 }
 
-/** Full crop list with search, grouped by category. */
+/**
+ * Full crop list with search, grouped by category. [forSelling] hides "All crops" and makes
+ * category headings non-clickable (a seller must pick an exact crop).
+ */
 @Composable
-private fun CropDialog(vm: AppViewModel, lang: String, onDismiss: () -> Unit) {
+fun CropDialog(
+    vm: AppViewModel,
+    lang: String,
+    forSelling: Boolean = false,
+    onPick: (categoryId: String?, cropId: String?) -> Unit,
+    onDismiss: () -> Unit,
+) {
     var q by remember { mutableStateOf("") }
     AlertDialog(
         onDismissRequest = onDismiss,
@@ -241,12 +252,12 @@ private fun CropDialog(vm: AppViewModel, lang: String, onDismiss: () -> Unit) {
                 )
                 val needle = q.trim().lowercase()
                 LazyColumn(Modifier.heightIn(max = 420.dp)) {
-                    item {
+                    if (!forSelling) item {
                         Text(
                             stringResource(R.string.all_crops),
                             fontWeight = FontWeight.Medium,
                             modifier = Modifier.fillMaxWidth()
-                                .clickable { vm.pickCrop(null, null); onDismiss() }
+                                .clickable { onPick(null, null); onDismiss() }
                                 .padding(vertical = 12.dp),
                         )
                     }
@@ -259,7 +270,7 @@ private fun CropDialog(vm: AppViewModel, lang: String, onDismiss: () -> Unit) {
                                     color = MandiColors.Brown,
                                     fontWeight = FontWeight.SemiBold,
                                     modifier = Modifier.fillMaxWidth()
-                                        .clickable { vm.pickCrop(cat.id, null); onDismiss() }
+                                        .clickable(enabled = !forSelling) { onPick(cat.id, null); onDismiss() }
                                         .padding(top = 14.dp, bottom = 6.dp),
                                 )
                             }
@@ -268,7 +279,7 @@ private fun CropDialog(vm: AppViewModel, lang: String, onDismiss: () -> Unit) {
                                     c.names.get(lang),
                                     fontSize = 16.sp,
                                     modifier = Modifier.fillMaxWidth()
-                                        .clickable { vm.pickCrop(cat.id, c.id); onDismiss() }
+                                        .clickable { onPick(cat.id, c.id); onDismiss() }
                                         .padding(start = 28.dp, top = 10.dp, bottom = 10.dp),
                                 )
                             }

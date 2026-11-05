@@ -49,9 +49,18 @@ data class Listing(
     val sellerName: String,
     val createdAtMillis: Long,
     val isSample: Boolean,
+    /** Photo keys on the photo server (empty for sample listings). */
+    val photos: List<String> = emptyList(),
+    val sellerId: String? = null,
+    /** "active", "sold" or "removed". */
+    val status: String = "active",
+    val expiresAtMillis: Long? = null,
 )
 
 enum class SortOrder { NEAREST, NEWEST, PRICE_LOW, PRICE_HIGH, QUANTITY }
 
 /** A place picked by the buyer: whole district (tehsil == null) or one tehsil. */
 data class PlaceSelection(val district: District, val tehsil: Tehsil?)
+
+/** The signed-in user's own profile. */
+data class Profile(val id: String, val name: String, val phone: String, val homeDistrict: String?)

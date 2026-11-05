@@ -20,7 +20,6 @@
     <string name="nearby_listings">Listings in this district</string>
     <string name="see_all">See all</string>
     <string name="sell_your_crop">Sell your crop</string>
-    <string name="sell_coming">Posting a crop opens in the next update (v1.001).</string>
     <string name="pick_district_first">Choose a district first.</string>
     <string name="language">Language</string>
 
@@ -55,7 +54,7 @@
     <string name="listing_count">%1$d listings</string>
 
     <!-- Detail -->
-    <string name="sample_banner">Sample listing for testing. Real listings start in v1.001.</string>
+    <string name="sample_banner">Sample listing for testing, not a real seller.</string>
     <string name="quantity">Quantity</string>
     <string name="price">Price</string>
     <string name="variety">Variety</string>
@@ -68,7 +67,7 @@
     <string name="navigate">Navigate</string>
     <string name="call">Call</string>
     <string name="whatsapp">WhatsApp</string>
-    <string name="login_coming">Google sign-in to contact sellers arrives in the next update (v1.001).</string>
+    <string name="login_coming">Calling and WhatsApp to sellers arrive in the next update (v1.002).</string>
     <string name="per_unit">/%1$s</string>
     <string name="back">Back</string>
 
@@ -78,4 +77,88 @@
     <string name="unit_tonne">tonne</string>
     <string name="unit_crate">crate</string>
     <string name="unit_piece">piece</string>
+
+    <!-- v1.001: sign-in, profile, account -->
+    <string name="me">Me</string>
+    <string name="sign_in">Sign in</string>
+    <string name="sign_in_why_sell">Sign in with Google to post your crop. Buyers will see your name and the place of your crop.</string>
+    <string name="sign_in_why_account">Sign in with Google to see and manage your listings.</string>
+    <string name="sign_in_privacy">We use your Google account only to log you in. Your email is never shown to anyone.</string>
+    <string name="continue_google">Continue with Google</string>
+    <string name="your_profile">Your profile</string>
+    <string name="your_name">Your name (shown to buyers)</string>
+    <string name="mobile_number">Mobile number</string>
+    <string name="phone_note">Buyers will call or WhatsApp you on this number. It is shown only to signed-in users.</string>
+    <string name="save">Save</string>
+    <string name="my_account">My account</string>
+    <string name="edit">Edit</string>
+    <string name="my_listings">My listings</string>
+    <string name="no_my_listings">You have not posted any crop yet.</string>
+    <string name="sign_out">Sign out</string>
+    <string name="delete_account">Delete my account</string>
+    <string name="delete_account_q">Delete your account?</string>
+    <string name="delete_account_detail">Your profile, all your listings and photos will be deleted for ever. This cannot be undone.</string>
+    <string name="account_deleted">Your account has been deleted.</string>
+    <string name="delete_listing_q">Delete this listing?</string>
+    <string name="delete">Delete</string>
+    <string name="cancel">Cancel</string>
+    <string name="mark_sold">Sold</string>
+    <string name="renew">Renew</string>
+    <string name="status_sold">Sold</string>
+    <string name="status_expired">Expired. Tap Renew to show it again</string>
+    <string name="expires_today">Expires today</string>
+    <plurals name="days_left">
+        <item quantity="one">Visible for %d more day</item>
+        <item quantity="other">Visible for %d more days</item>
+    </plurals>
+    <string name="marked_sold">Marked as sold.</string>
+    <string name="renewed">Listing renewed.</string>
+    <string name="deleted">Listing deleted.</string>
+
+    <!-- v1.001: sell form -->
+    <string name="step_crop">Which crop?</string>
+    <string name="variety_optional">Variety (optional), e.g. Sharbati, 1121</string>
+    <string name="step_quantity">How much?</string>
+    <string name="step_price">Your price</string>
+    <string name="price_per">Price per %1$s</string>
+    <string name="step_place">Where is the crop?</string>
+    <string name="where_is_crop">Where is the crop?</string>
+    <string name="choose_tehsil">Choose tehsil</string>
+    <string name="step_gps">Exact location</string>
+    <string name="gps_hint">Stand at your crop, field or godown and tap the button. Buyers will see this point and can navigate to it.</string>
+    <string name="gps_capture">Capture GPS here</string>
+    <string name="gps_again">Capture again</string>
+    <string name="gps_finding">Finding your location…</string>
+    <string name="gps_saved">Location saved</string>
+    <string name="gps_accuracy">accuracy ± %1$d m</string>
+    <string name="gps_weak">Weak GPS signal. Go to an open place and capture again for a better point.</string>
+    <string name="check_on_map">Check on map</string>
+    <string name="step_photos">Photos</string>
+    <string name="camera">Camera</string>
+    <string name="gallery">Gallery</string>
+    <string name="upload_more_photos">Upload more photos with Seller Premium (coming soon)</string>
+    <string name="post_listing">Post listing</string>
+    <string name="posting">Posting…</string>
+    <string name="posted_ok">Your crop is posted! Buyers in your district can see it now.</string>
+
+    <!-- v1.001: messages -->
+    <string name="server_not_ready">This test version is not connected to the server yet.</string>
+    <string name="sample_tag">Sample</string>
+    <string name="err_load">Could not load listings. Check your internet.</string>
+    <string name="retry">Retry</string>
+    <string name="err_login">Sign-in failed. Check your internet and try again.</string>
+    <string name="err_name">Please enter your name.</string>
+    <string name="err_phone">Please enter a valid 10-digit mobile number.</string>
+    <string name="err_network">Something went wrong. Check your internet and try again.</string>
+    <string name="err_pick_crop">Choose the crop.</string>
+    <string name="err_quantity">Enter the quantity.</string>
+    <string name="err_price">Enter the price.</string>
+    <string name="err_pick_tehsil">Choose the district and tehsil of the crop.</string>
+    <string name="err_gps">Tap \"Capture GPS here\" while standing at your crop.</string>
+    <string name="err_gps_failed">Could not get your location. Turn on GPS and try again.</string>
+    <string name="err_gps_permission">Allow precise location to mark where your crop is.</string>
+    <string name="err_photo">Could not use this photo. Try another one.</string>
+    <string name="err_photo_server">Photo upload is not set up in this test version. Remove the photos to post.</string>
+    <string name="err_limit_active">You already have 10 active listings. Mark one as sold or delete one first.</string>
+    <string name="err_limit_daily">Too many listings today. Please try again tomorrow.</string>
 </resources>

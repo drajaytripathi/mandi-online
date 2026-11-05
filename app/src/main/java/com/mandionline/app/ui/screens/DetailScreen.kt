@@ -3,6 +3,8 @@ package com.mandionline.app.ui.screens
 import android.content.Intent
 import android.net.Uri
 import androidx.compose.foundation.background
+import androidx.compose.foundation.pager.HorizontalPager
+import androidx.compose.foundation.pager.rememberPagerState
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
@@ -32,12 +34,15 @@ import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
+import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import coil3.compose.AsyncImage
 import com.mandionline.app.R
+import com.mandionline.app.data.Backend
 import com.mandionline.app.ui.AppViewModel
 import com.mandionline.app.ui.theme.MandiColors
 import com.mandionline.app.util.Geo
@@ -102,12 +107,35 @@ fun DetailScreen(vm: AppViewModel, listingId: String, snackbar: SnackbarHostStat
                     modifier = Modifier.fillMaxWidth().background(MandiColors.AmberLight).padding(horizontal = 16.dp, vertical = 8.dp),
                 )
             }
-            // Photo placeholder (real photos arrive with posting in v1.001)
-            Box(
-                Modifier.padding(16.dp).fillMaxWidth().height(180.dp)
-                    .clip(RoundedCornerShape(14.dp)).background(MandiColors.GreenLight),
-                contentAlignment = Alignment.Center,
-            ) { Text(categoryEmoji(crop?.categoryId), fontSize = 72.sp) }
+            if (l.photos.isNotEmpty() && Backend.photosConfigured) {
+                val pager = rememberPagerState { l.photos.size }
+                Box(Modifier.padding(16.dp).fillMaxWidth().height(260.dp).clip(RoundedCornerShape(14.dp)).background(MandiColors.GreenLight)) {
+                    HorizontalPager(state = pager, modifier = Modifier.fillMaxSize()) { page ->
+                        AsyncImage(
+                            model = Backend.photoUrl(l.photos[page]),
+                            contentDescription = null,
+                            contentScale = ContentScale.Crop,
+                            modifier = Modifier.fillMaxSize(),
+                        )
+                    }
+                    if (l.photos.size > 1) {
+                        Text(
+                            "${pager.currentPage + 1} / ${l.photos.size}",
+                            color = MandiColors.GreenLight,
+                            fontSize = 13.sp,
+                            modifier = Modifier.align(Alignment.BottomEnd).padding(8.dp)
+                                .clip(RoundedCornerShape(50)).background(MandiColors.Brown)
+                                .padding(horizontal = 10.dp, vertical = 2.dp),
+                        )
+                    }
+                }
+            } else {
+                Box(
+                    Modifier.padding(16.dp).fillMaxWidth().height(180.dp)
+                        .clip(RoundedCornerShape(14.dp)).background(MandiColors.GreenLight),
+                    contentAlignment = Alignment.Center,
+                ) { Text(categoryEmoji(crop?.categoryId), fontSize = 72.sp) }
+            }
 
             Column(Modifier.padding(horizontal = 16.dp)) {
                 Text(
