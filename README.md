@@ -77,11 +77,17 @@ Selling takes less than a minute: pick the crop, enter quantity and price, stand
 
 ## 📱 Screenshots
 
-<p>
-<img src="docs/screenshots/01-language.png" width="220" alt="Choose your language" />
-</p>
+| Home | Mandi price board | Listing details |
+|:---:|:---:|:---:|
+| <img src="docs/screenshots/02-home.png" width="220" alt="Home: choose district and crop" /> | <img src="docs/screenshots/03-price-board.png" width="220" alt="Price board with tehsil and crop filters" /> | <img src="docs/screenshots/04-detail.png" width="220" alt="Listing details with Navigate" /> |
+| **Pick your district, tap a crop** | **Tehsil and crop filters, sorting** | **Price, quantity, place, Navigate** |
 
-*More screenshots coming with the next test build.*
+| Search district or tehsil | हिन्दी में | Choose your language |
+|:---:|:---:|:---:|
+| <img src="docs/screenshots/05-search.png" width="220" alt="Search district or tehsil" /> | <img src="docs/screenshots/06-home-hindi.png" width="220" alt="Home screen in Hindi" /> | <img src="docs/screenshots/01-language.png" width="220" alt="Choose your language" /> |
+| **Type a few letters** | **Full Hindi app** | **10 Indian languages** |
+
+*Screenshots from the test build with sample listings.*
 
 ---
 
