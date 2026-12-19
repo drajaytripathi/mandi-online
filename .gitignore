@@ -11,3 +11,9 @@ captures/
 .cxx/
 *.apk
 *.aab
+
+# Local only, never upload
+HANDOFF.md
+google-services.json
+*.keystore
+*.jks
