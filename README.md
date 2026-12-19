@@ -1,128 +1,108 @@
-<div align="center">
+# Mandi Online
 
-# 🌾 Mandi Online
+**An Android marketplace where farmers post crops for sale and nearby buyers find them, see the price and reach the seller directly.**
 
-### Buy and sell grain and crops directly, near you
+Android 8.0+ (minSdk 26) | Kotlin + Jetpack Compose | English and Hindi complete, 8 more Indian languages planned | Current build: v1.001 (test)
 
-**Farmers · Traders · Wholesalers** · Android · 10 Indian languages
+## What it does
 
-`Status: test builds (v1.001)` · `Android 8.0+` · `Free with optional Premium`
+Farmers post the crop they want to sell. Buyers choose their district or tehsil, pick a crop, and see a **mandi price board**: crop, quantity, price per quintal and how far each lot is from them. A listing shows photos and the seller's details, and opens Google Maps directions to the exact spot.
 
-</div>
+Selling is quick: pick the crop, enter quantity and price, stand at the crop and capture the GPS point, add photos, and post.
 
----
+## Key features
 
-## About this app
+**For buyers**
+- Search by district or tehsil (English or local script), or browse state, then district.
+- Price board with crop, variety, quantity, price, place and how long ago it was posted.
+- Distance from you, calculated on your own phone (straight-line km).
+- Sort by nearest, newest, price (low to high or high to low) and quantity.
+- Crop catalogue in 12 categories with search.
+- Navigate to the crop's GPS point with Google Maps.
+- Browse without an account; sign-in is needed only to sell.
 
-**Mandi Online** is a simple marketplace where farmers post the crop they want to sell, and buyers nearby find it, check the price and reach the farm or godown directly, with no middlemen.
+**For sellers**
+- Post a crop: variety, quantity (kg, quintal, tonne, crate, piece), price, negotiable or fixed.
+- Capture the exact GPS point, with accuracy shown.
+- Photos from camera or gallery, compressed before upload.
+- My listings: mark as sold, renew or delete.
+- Listings expire automatically so the board stays fresh.
 
-Choose your **district or tehsil**, pick a crop, and see every lot on a clear **mandi price board**: crop, quantity, price per quintal and **how far it is from you**. Tap a listing to see photos and the seller's details, and open **Google Maps directions** to the exact spot.
+**Account and safety**
+- Google sign-in, no separate password.
+- Delete-my-account option.
+- Posting limits and per-user access rules are enforced on the server (row-level security).
 
-Selling takes less than a minute: pick the crop, enter quantity and price, stand at your crop and tap **Capture GPS here**, add photos, and post.
+## Languages
 
----
+Hindi, English, Marathi, Gujarati, Punjabi, Bengali, Tamil, Telugu, Kannada, Malayalam. English and Hindi are complete; the other eight are being translated.
 
-## ✨ Features
+## Screenshots
 
-### For buyers
-- 📍 **Search by district or tehsil**: type the name in English or your own script, or browse state → district. One tap shows **all listings in the district**.
-- 📋 **Mandi price board**: crop, variety, quantity, price per unit, place and how long ago it was posted, all in one line.
-- 📏 **Distance from you**: calculated on your own phone (straight-line km). Your location never leaves your phone while browsing.
-- 🔃 **Sort**: nearest, newest, price low → high, price high → low, biggest quantity.
-- 🌱 **Every crop**: 12 categories and 60+ crops (grains, pulses, oilseeds, vegetables, fruits, spices, fibre, cash crops, dry fruits, fodder / bhusa, flowers and more), each with a search.
-- 🧭 **Navigate**: Google Maps directions to the crop's exact GPS point.
-- 👀 **Browse without an account**: sign-in is needed only to sell or contact a seller.
-
-### For sellers
-- ➕ **Post a crop in one page**: crop, variety, quantity (kg / quintal / tonne / crate / piece), price, negotiable or fixed.
-- 🛰️ **Exact GPS point** of your crop, with accuracy shown and a "Check on map" button.
-- 📷 **Photos from camera or gallery**, automatically made small so they upload fast on slow networks.
-- 🗂️ **My listings**: see days left, mark **Sold**, **Renew**, or **Delete** any time.
-- ⏳ **Auto-expiry** keeps the board fresh: vegetables, fruits and flowers after 5 days; grains and other crops after 30 days.
-
-### Safe and simple
-- 🔐 **Google sign-in**: no new password to remember. Your email is never shown to anyone.
-- 📞 Your mobile number is shown **only to signed-in users** who want to contact you.
-- 🗑️ **Delete my account** removes your profile, listings and photos for ever.
-- 🛡️ Spam limits on posting, and only you can change your own listings.
-
----
-
-## 🗣️ Languages
-
-हिन्दी · English · मराठी · ગુજરાતી · ਪੰਜਾਬੀ · বাংলা · தமிழ் · తెలుగు · ಕನ್ನಡ · മലയാളം
-
-*(English and Hindi are complete; the other eight are being translated.)*
-
----
-
-## 💎 Plans
-
-| | **Free** | **Buyer Premium** | **Seller Premium** |
-|---|:---:|:---:|:---:|
-| Price | ₹0 | ₹50 / month or ₹500 / year | ₹100 / month or ₹1,000 / year |
-| Search any district or tehsil in India | ✅ | ✅ | ✅ |
-| All filters and sorting | ✅ | ✅ | ✅ |
-| One-tap **whole state / all-India** search | | ✅ | |
-| Instant alerts for new listings | | ✅ | |
-| Google ads removed | | ✅ | |
-| Listing shown in matching crop searches **all over India** with a ⭐ badge | | | ✅ |
-| Upload more photos | | | ✅ |
-
-**Mandi Online Assisted** (our team helps you sell to big wholesalers and explore export): *launching soon*, state by state.
-
-*Premium plans arrive in a later version.*
-
----
-
-## 📱 Screenshots
-
-| Home | Mandi price board | Listing details |
+| Home | Price board | Listing details |
 |:---:|:---:|:---:|
-| <img src="docs/screenshots/02-home.png" width="220" alt="Home: choose district and crop" /> | <img src="docs/screenshots/03-price-board.png" width="220" alt="Price board with tehsil and crop filters" /> | <img src="docs/screenshots/04-detail.png" width="220" alt="Listing details with Navigate" /> |
-| **Pick your district, tap a crop** | **Tehsil and crop filters, sorting** | **Price, quantity, place, Navigate** |
+| <img src="docs/screenshots/02-home.png" width="220" alt="Home: choose district and crop" /> | <img src="docs/screenshots/03-price-board.png" width="220" alt="Price board with filters" /> | <img src="docs/screenshots/04-detail.png" width="220" alt="Listing details with Navigate" /> |
 
-| Search district or tehsil | हिन्दी में | Choose your language |
+| Search | Hindi | Language choice |
 |:---:|:---:|:---:|
 | <img src="docs/screenshots/05-search.png" width="220" alt="Search district or tehsil" /> | <img src="docs/screenshots/06-home-hindi.png" width="220" alt="Home screen in Hindi" /> | <img src="docs/screenshots/01-language.png" width="220" alt="Choose your language" /> |
-| **Type a few letters** | **Full Hindi app** | **10 Indian languages** |
 
-*Screenshots from the test build with sample listings.*
+Screenshots are from a test build with sample listings.
 
----
+## Download / install
 
-## 🗺️ Roadmap
+Test APKs are published on the [Releases page](https://github.com/drajaytripathi/mandi-online/releases/latest). Install over the previous version; settings are kept. The published release is a test build (v1.000, sample data). The app is in testing, not yet on the Play Store.
+
+## Roadmap
 
 | Version | What's new | Status |
 |---|---|---|
-| v1.000 | Languages, district/tehsil search, home + price board, distance on phone (sample data) | ✅ Released (test) |
-| v1.001 | Google sign-in, sell with GPS + photos, My listings, auto-expiry, delete account | 🔨 Built, server setup in progress |
+| v1.000 | Languages, district/tehsil search, home and price board, distance on phone (sample data) | Released (test) |
+| v1.001 | Google sign-in, sell with GPS and photos, My listings, auto-expiry, delete account | Built, server setup in progress |
 | v1.002 | Call / WhatsApp seller, price and quantity filters, report / block, free alerts | Planned |
-| v1.003 | Ads (Google + our own local "Sponsored" ads) | Planned |
-| v1.004 | Buyer and Seller Premium, featured listings, state / all-India search | Planned |
-| v1.005 | All 10 languages, Assisted waitlist, privacy policy, Play Store closed test | Planned |
+| v1.003 | Ads | Planned |
+| v1.004 | Optional paid plans for buyers and sellers (featured listings, state-wide search) | Planned |
+| v1.005 | All 10 languages, privacy policy, Play Store closed test | Planned |
 
----
+## Tech stack
 
-## 📥 Download (testers)
+- **App:** Kotlin, Jetpack Compose, minSdk 26, target SDK 36, Gradle (Kotlin DSL)
+- **Server:** Supabase (Postgres, Google login, row-level security); schema in `supabase/schema.sql`
+- **Photos:** Cloudflare R2 behind a small Worker; code in `worker/photo-worker.js`
+- **CI:** GitHub Actions builds an APK on every push; a `vX.XXX` tag publishes a release
 
-Test APKs are attached to each [release](../../releases). Install over the previous version; your settings are kept.
+## How to build
 
----
+Requires JDK 17 and the Android SDK.
 
-<details>
-<summary><b>For developers</b></summary>
+1. Copy `secrets.properties.example` to `secrets.properties` and fill in your own values (`SUPABASE_URL`, `SUPABASE_ANON_KEY`, `GOOGLE_WEB_CLIENT_ID`, `PHOTO_WORKER_URL`). This file is git-ignored. With the values left empty, the app runs on bundled sample data only.
+2. The debug build signs with `keystore/debug.keystore` (key alias `androiddebugkey`, standard Android debug credentials). Key files are git-ignored, so create it once, for example by copying your own `~/.android/debug.keystore` there.
+3. Build the debug APK:
 
-- **App:** Kotlin + Jetpack Compose, minSdk 26, target 36
-- **Server:** Supabase (Postgres, Google login, row-level security), see `supabase/schema.sql`
-- **Photos:** Cloudflare R2 behind a small Worker, see `worker/photo-worker.js`
-- **Builds:** GitHub Actions builds an APK on every push; a `vX.XXX` tag publishes a release
-- **Keys:** copy `secrets.properties.example` to `secrets.properties` (never committed); cloud builds read GitHub repository secrets
+```
+./gradlew assembleDebug        # Windows: gradlew.bat assembleDebug
+```
 
-</details>
+For your own backend, run `supabase/schema.sql` in a Supabase SQL editor and deploy `worker/photo-worker.js` as a Cloudflare Worker. Cloud builds read the same four values from GitHub repository secrets.
 
-<div align="center">
+## Project structure
 
-Made in India for Indian farmers 🇮🇳
+```
+app/src/main/java/com/mandionline/app/
+  data/     backend, models, repositories, preferences
+  ui/       view model, screens (home, results, detail, sell, account), theme
+  util/     geo distance, Google login, photo handling
+app/src/main/assets/   crops, locations and sample listings (JSON)
+app/src/main/res/      strings (English, Hindi), themes, icons
+supabase/   database schema
+worker/     photo upload worker
+docs/       screenshots
+```
 
-</div>
+## Privacy and data
+
+Browsing needs no account, and distance is computed on your own phone, so your location is not sent while browsing. Signing in uses Google; the seller's own location is captured only when posting a listing. A seller can delete their account from the app. A published privacy policy is planned for v1.005.
+
+## License
+
+All rights reserved.
